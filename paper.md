@@ -2,7 +2,7 @@
 
 **An O(n) certificate for which elements of an array are already sorted**
 
-Sammuel Pendry, with reconstruction assistance from Claude (Anthropic). 2026. Code Apache 2.0, text CC BY 4.0.
+S. Pendry, with reconstruction assistance from Claude (Anthropic). 2026. Code Apache 2.0, text CC BY 4.0.
 
 ---
 
@@ -89,4 +89,4 @@ The worked examples above are its output.
 
 ---
 
-*Reconstruction of a lost original. Concept and algorithm: Sammuel Pendry. Rebuilt from the surviving Sieve Sort code with Claude (Anthropic). Part of the Pendry Sort family. Text CC BY 4.0, code Apache 2.0.*
+*Reconstruction of a lost original. Concept and algorithm: S. Pendry. Rebuilt from the surviving Sieve Sort code with Claude (Anthropic). Part of the Pendry Sort family. Text CC BY 4.0, code Apache 2.0.*

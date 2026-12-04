@@ -27,4 +27,4 @@ swap:              window [0, 1], 0 of 2 positions confirmed in final place
 
 ## Credit and license
 
-Concept and algorithm: Sammuel Pendry, reconstructed with Claude (Anthropic) from the surviving Sieve Sort code. Text CC BY 4.0, code Apache 2.0.
+Concept and algorithm: S. Pendry, reconstructed with Claude (Anthropic) from the surviving Sieve Sort code. Text CC BY 4.0, code Apache 2.0.

@@ -9,7 +9,7 @@
  * Sieve Sort (Part 6 of the Pendry Sort paper), and this rebuilds it in clean
  * standalone form from that surviving implementation.
  *
- * Copyright 2026 HalfHuman Draft - Pendry, S.
+ * Copyright 2026 S. Pendry
  * Licensed under the Apache License, Version 2.0.
  */
 
