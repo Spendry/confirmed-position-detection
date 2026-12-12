@@ -1,5 +1,7 @@
 # Confirmed Position Detection
 
+> **Moved.** This work now lives in [pendry-sort/confirmed-position-detection](https://github.com/Spendry/pendry-sort/tree/main/confirmed-position-detection). This repo is archived and keeps the commit history.
+
 > Part of my [portfolio](https://github.com/Spendry/portfolio).
 
 An O(n) certificate for which elements of an array already sit in their final sorted position, provable without sorting. An element is certified done when it is both a prefix maximum (larger than or equal to everything on its left) and a suffix minimum (smaller than or equal to everything on its right). Two linear passes find the shortest window that still needs sorting; everything outside it is confirmed correct.
